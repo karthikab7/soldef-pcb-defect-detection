@@ -1,0 +1,31 @@
+{
+  "task": "solder",
+  "views": [
+    "V2",
+    "V2.1"
+  ],
+  "labels": [
+    "good",
+    "exc_solder",
+    "poor_solder",
+    "spike"
+  ],
+  "seed": 20260820,
+  "strategy": "exhaustive group assignment, grouped by case_study/component",
+  "group_assignment": {
+    "CS1/R0805": "test",
+    "CS1/R1206": "val",
+    "CS2/R0603": "train",
+    "CS2/R0805": "train",
+    "CS2/R1206": "val",
+    "CS6/C0805": "train",
+    "CS6/R0805": "train"
+  },
+  "images": {
+    "train": 130,
+    "val": 30,
+    "test": 40
+  },
+  "class_mix_l1_divergence": 3.6231,
+  "size_error_l1": 0.1
+}

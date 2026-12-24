@@ -1,0 +1,9 @@
+iou_type,class,mean_AP,sd_AP,n_folds_scored,folds_undefined
+bbox,exc_solder,0.6996,0.0521,7,
+bbox,good,0.5287,0.1074,6,2
+bbox,poor_solder,0.3536,0.2063,6,4
+bbox,spike,0.2467,0.1714,7,
+segm,exc_solder,0.7116,0.0475,7,
+segm,good,0.5346,0.1134,6,2
+segm,poor_solder,0.3131,0.1718,6,4
+segm,spike,0.2754,0.1827,7,

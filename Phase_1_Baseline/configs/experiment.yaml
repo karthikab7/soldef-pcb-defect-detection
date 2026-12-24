@@ -1,0 +1,33 @@
+# Which experiments Phase 1 defines, and the evaluation protocol for each.
+#
+# The two tasks are separate because the annotation vocabulary is disjoint by
+# viewpoint and `good` is overloaded across the boundary (docs/DATASET_NOTES.md S3).
+
+experiments:
+
+  P1_E01_position_reproduction:
+    task: position
+    views: [V1]
+    classes: [good, no_good]
+    protocol: holdout          # 15 groups, split is balanced (class-mix L1 0.042)
+    paper_reference: {det: 62.11, seg: 68.57}
+
+  P1_E02_solder_reproduction:
+    task: solder
+    views: [V2, "V2.1"]
+    classes: [good, exc_solder, poor_solder, spike]
+    # Only 7 groups exist and the holdout test split is a single group
+    # (CS1/R0805, 40 images). Leave-one-group-out uses
+    # every group as test exactly once, at 7x the training cost (~7 x 12 min).
+    protocol: logo             # holdout | logo
+    paper_reference: {det: 42.70, seg: 48.30}
+
+evaluation:
+  # COCO-style AP. Reported for both iou_types, per class and pooled.
+  iou_types: [bbox, segm]
+  iou_thresholds: [0.50, 0.05, 0.95]   # start, step, stop
+  score_threshold: 0.05
+  bootstrap:
+    enabled: true
+    n_resamples: 1000        # resampled over test images, not instances
+    seed: 20260820

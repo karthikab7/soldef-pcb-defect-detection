@@ -1,0 +1,36 @@
+# Mask R-CNN reproduction baseline.
+#
+# Kept as close to Fontana et al. (2024) as the paper specifies. Where the paper
+# is silent (optimiser schedule, augmentation, input scaling) the choice is the
+# torchvision reference default or the legacy run's value, and is marked below.
+# Deviations from this file belong in a separate experiment id, never here.
+
+model:
+  arch: maskrcnn_resnet50_fpn
+  weights: DEFAULT            # COCO-pretrained; the paper also fine-tunes from COCO
+  trainable_backbone_layers: 3   # torchvision default for pretrained weights
+  # Images are 2560x1440. The GPU is 6 GB, so full resolution does not fit at
+  # batch >1. min/max_size below is the torchvision transform, applied after the
+  # dataset's own longest-side resize (see data.max_width).
+  min_size: 640
+  max_size: 1024
+
+data:
+  max_width: 1280             # legacy value; longest-side resize before the model
+  batch_size: 2               # 6 GB VRAM. Legacy used 4 at this resolution.
+  num_workers: 4
+
+optim:
+  # Legacy run's values, which trained stably (loss 3.60 -> 0.11 over 20 epochs).
+  name: sgd
+  lr: 0.005
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: steplr
+  step_size: 8
+  gamma: 0.1
+  epochs: 20
+  amp: true                   # required to fit batch 2 at this resolution
+  grad_clip: null
+
+seed: 20260820

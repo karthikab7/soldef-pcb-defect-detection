@@ -1,0 +1,14 @@
+data/raw/
+data/processed/
+runs/
+**/outputs/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.zip
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/

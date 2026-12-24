@@ -1,0 +1,127 @@
+{
+  "task": "solder",
+  "n_folds": 7,
+  "seed": 20260820,
+  "strategy": "leave-one-group-out over case_study/component",
+  "folds": [
+    {
+      "fold": 0,
+      "test_group": "CS1/R0805",
+      "val_group": "CS6/C0805",
+      "train_groups": [
+        "CS1/R1206",
+        "CS2/R0603",
+        "CS2/R0805",
+        "CS2/R1206",
+        "CS6/R0805"
+      ],
+      "images": {
+        "train": 139,
+        "val": 21,
+        "test": 40
+      }
+    },
+    {
+      "fold": 1,
+      "test_group": "CS1/R1206",
+      "val_group": "CS6/C0805",
+      "train_groups": [
+        "CS1/R0805",
+        "CS2/R0603",
+        "CS2/R0805",
+        "CS2/R1206",
+        "CS6/R0805"
+      ],
+      "images": {
+        "train": 159,
+        "val": 21,
+        "test": 20
+      }
+    },
+    {
+      "fold": 2,
+      "test_group": "CS2/R0603",
+      "val_group": "CS6/C0805",
+      "train_groups": [
+        "CS1/R0805",
+        "CS1/R1206",
+        "CS2/R0805",
+        "CS2/R1206",
+        "CS6/R0805"
+      ],
+      "images": {
+        "train": 169,
+        "val": 21,
+        "test": 10
+      }
+    },
+    {
+      "fold": 3,
+      "test_group": "CS2/R0805",
+      "val_group": "CS6/C0805",
+      "train_groups": [
+        "CS1/R0805",
+        "CS1/R1206",
+        "CS2/R0603",
+        "CS2/R1206",
+        "CS6/R0805"
+      ],
+      "images": {
+        "train": 143,
+        "val": 21,
+        "test": 36
+      }
+    },
+    {
+      "fold": 4,
+      "test_group": "CS2/R1206",
+      "val_group": "CS6/C0805",
+      "train_groups": [
+        "CS1/R0805",
+        "CS1/R1206",
+        "CS2/R0603",
+        "CS2/R0805",
+        "CS6/R0805"
+      ],
+      "images": {
+        "train": 169,
+        "val": 21,
+        "test": 10
+      }
+    },
+    {
+      "fold": 5,
+      "test_group": "CS6/C0805",
+      "val_group": "CS1/R1206",
+      "train_groups": [
+        "CS1/R0805",
+        "CS2/R0603",
+        "CS2/R0805",
+        "CS2/R1206",
+        "CS6/R0805"
+      ],
+      "images": {
+        "train": 159,
+        "val": 20,
+        "test": 21
+      }
+    },
+    {
+      "fold": 6,
+      "test_group": "CS6/R0805",
+      "val_group": "CS6/C0805",
+      "train_groups": [
+        "CS1/R0805",
+        "CS1/R1206",
+        "CS2/R0603",
+        "CS2/R0805",
+        "CS2/R1206"
+      ],
+      "images": {
+        "train": 116,
+        "val": 21,
+        "test": 63
+      }
+    }
+  ]
+}

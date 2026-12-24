@@ -1,0 +1,158 @@
+{
+  "experiment": "P1_E02_solder_reproduction",
+  "protocol": "leave-one-group-out",
+  "n_folds": 7,
+  "folds": [
+    {
+      "fold": 0,
+      "test_group": "CS1/R0805",
+      "test_images": 40,
+      "bbox_AP": 0.3741,
+      "bbox_AP50": 0.6128,
+      "segm_AP": 0.3898,
+      "segm_AP50": 0.6485
+    },
+    {
+      "fold": 1,
+      "test_group": "CS1/R1206",
+      "test_images": 20,
+      "bbox_AP": 0.4307,
+      "bbox_AP50": 0.6641,
+      "segm_AP": 0.4233,
+      "segm_AP50": 0.6641
+    },
+    {
+      "fold": 2,
+      "test_group": "CS2/R0603",
+      "test_images": 10,
+      "bbox_AP": 0.6307,
+      "bbox_AP50": 0.8866,
+      "segm_AP": 0.6273,
+      "segm_AP50": 0.8881
+    },
+    {
+      "fold": 3,
+      "test_group": "CS2/R0805",
+      "test_images": 36,
+      "bbox_AP": 0.4563,
+      "bbox_AP50": 0.705,
+      "segm_AP": 0.5059,
+      "segm_AP50": 0.7031
+    },
+    {
+      "fold": 4,
+      "test_group": "CS2/R1206",
+      "test_images": 10,
+      "bbox_AP": 0.5839,
+      "bbox_AP50": 0.8064,
+      "segm_AP": 0.5805,
+      "segm_AP50": 0.8775
+    },
+    {
+      "fold": 5,
+      "test_group": "CS6/C0805",
+      "test_images": 21,
+      "bbox_AP": 0.3819,
+      "bbox_AP50": 0.5199,
+      "segm_AP": 0.327,
+      "segm_AP50": 0.5245
+    },
+    {
+      "fold": 6,
+      "test_group": "CS6/R0805",
+      "test_images": 63,
+      "bbox_AP": 0.4254,
+      "bbox_AP50": 0.7276,
+      "segm_AP": 0.447,
+      "segm_AP50": 0.7221
+    }
+  ],
+  "aggregate": {
+    "bbox_AP": {
+      "mean": 0.469,
+      "sd": 0.0996,
+      "min": 0.3741,
+      "max": 0.6307
+    },
+    "bbox_AP50": {
+      "mean": 0.7032,
+      "sd": 0.1212,
+      "min": 0.5199,
+      "max": 0.8866
+    },
+    "segm_AP": {
+      "mean": 0.4715,
+      "sd": 0.1063,
+      "min": 0.327,
+      "max": 0.6273
+    },
+    "segm_AP50": {
+      "mean": 0.7183,
+      "sd": 0.129,
+      "min": 0.5245,
+      "max": 0.8881
+    }
+  },
+  "per_class": {
+    "bbox": {
+      "exc_solder": {
+        "mean": 0.6996,
+        "sd": 0.0521,
+        "n_folds_scored": 7,
+        "folds_undefined": []
+      },
+      "good": {
+        "mean": 0.5287,
+        "sd": 0.1074,
+        "n_folds_scored": 6,
+        "folds_undefined": [
+          2
+        ]
+      },
+      "poor_solder": {
+        "mean": 0.3536,
+        "sd": 0.2063,
+        "n_folds_scored": 6,
+        "folds_undefined": [
+          4
+        ]
+      },
+      "spike": {
+        "mean": 0.2467,
+        "sd": 0.1714,
+        "n_folds_scored": 7,
+        "folds_undefined": []
+      }
+    },
+    "segm": {
+      "exc_solder": {
+        "mean": 0.7116,
+        "sd": 0.0475,
+        "n_folds_scored": 7,
+        "folds_undefined": []
+      },
+      "good": {
+        "mean": 0.5346,
+        "sd": 0.1134,
+        "n_folds_scored": 6,
+        "folds_undefined": [
+          2
+        ]
+      },
+      "poor_solder": {
+        "mean": 0.3131,
+        "sd": 0.1718,
+        "n_folds_scored": 6,
+        "folds_undefined": [
+          4
+        ]
+      },
+      "spike": {
+        "mean": 0.2754,
+        "sd": 0.1827,
+        "n_folds_scored": 7,
+        "folds_undefined": []
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+experiment,split,iou_type,class,AP
+P1_E01_position_reproduction,test,bbox,good,0.5454
+P1_E01_position_reproduction,test,bbox,no_good,0.6022
+P1_E01_position_reproduction,test,segm,good,0.6964
+P1_E01_position_reproduction,test,segm,no_good,0.6981

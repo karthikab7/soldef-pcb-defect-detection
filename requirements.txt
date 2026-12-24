@@ -1,0 +1,15 @@
+# Pinned to the versions the Phase 1 audit was executed with
+# (Python 3.11.15, CUDA 12.4, RTX 2060 6 GB).
+torch==2.6.0
+torchvision==0.21.0
+torchmetrics==1.9.0
+numpy==2.5.0
+matplotlib==3.11.0
+opencv-python
+pandas
+pycocotools
+pillow
+pyyaml
+scipy
+scikit-learn
+ultralytics  # only for Phase_1_Baseline/src/modern_baselines.py

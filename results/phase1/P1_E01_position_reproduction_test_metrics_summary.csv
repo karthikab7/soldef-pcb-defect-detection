@@ -1,0 +1,3 @@
+experiment,iou_type,split,AP,AP50,AP75,AP_ci95_hi,AP_ci95_lo,AR100
+P1_E01_position_reproduction,bbox,test,0.5738,0.719,0.6818,0.7246,0.4616,0.84
+P1_E01_position_reproduction,segm,test,0.6972,0.719,0.719,0.8638,0.5679,0.98

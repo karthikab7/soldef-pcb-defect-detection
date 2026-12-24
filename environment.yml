@@ -1,0 +1,27 @@
+# conda env create -f environment.yml
+# The audit and split were executed in an environment matching this file
+# (Python 3.11.15, torch 2.6.0+cu124, RTX 2060 6 GB).
+name: soldef
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch=2.6.0
+  - torchvision=0.21.0
+  - pytorch-cuda=12.4
+  - numpy
+  - matplotlib
+  - pandas
+  - pillow
+  - pyyaml
+  - jupyterlab
+  - pip
+  - pip:
+      - torchmetrics==1.9.0
+      - opencv-python
+      - pycocotools
+      - scipy
+      - scikit-learn
+      - ultralytics

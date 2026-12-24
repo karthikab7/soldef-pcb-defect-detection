@@ -1,0 +1,7 @@
+task,split,groups,images,instances,n_exc_solder,n_good,n_no_good,n_poor_solder,n_spike
+position,train,10,164,164,,80,84,,
+position,val,3,34,34,,17,17,,
+position,test,2,30,30,,15,15,,
+solder,train,4,130,289,137,36,,20,96
+solder,val,2,30,66,19,21,,12,14
+solder,test,1,40,88,26,17,,25,20

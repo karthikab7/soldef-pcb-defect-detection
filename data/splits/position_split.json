@@ -1,0 +1,36 @@
+{
+  "task": "position",
+  "views": [
+    "V1"
+  ],
+  "labels": [
+    "good",
+    "no_good"
+  ],
+  "seed": 20260820,
+  "strategy": "exhaustive group assignment, grouped by case_study/component",
+  "group_assignment": {
+    "CS1/R0805": "train",
+    "CS1/R1206": "train",
+    "CS2/R0603": "train",
+    "CS2/R0805": "train",
+    "CS2/R1206": "train",
+    "CS3/R0805": "train",
+    "CS3/R1206": "train",
+    "CS4/R0603": "val",
+    "CS4/R0805": "train",
+    "CS4/R1206": "train",
+    "CS5/R0603": "test",
+    "CS5/R0805": "test",
+    "CS5/R1206": "val",
+    "CS6/C0805": "val",
+    "CS6/R0805": "train"
+  },
+  "images": {
+    "train": 164,
+    "val": 34,
+    "test": 30
+  },
+  "class_mix_l1_divergence": 0.0419,
+  "size_error_l1": 0.0386
+}
